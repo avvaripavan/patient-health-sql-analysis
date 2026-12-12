@@ -1,0 +1,31 @@
+Month,Fluid_Retention,Doctors_Action,Systolic_BP,Diastolic_BP
+Jan 2023,,Maintain baseline meds.,125,80
+Feb 2023,,Maintain baseline meds.,125,80
+Mar 2023,,Maintain baseline meds.,125,80
+Apr 2023,,Maintain baseline meds.,125,80
+May 2023,,Maintain baseline meds.,125,80
+Jun 2023,,Maintain baseline meds.,125,80
+Jul 2023,Mild,Increased BP meds.,135,85
+Aug 2023,Mild,Added diuretic.,142,90
+Sep 2023,Moderate,Increased diuretic.,148,94
+Oct 2023,Severe,Added 3rd BP med.,155,98
+Nov 2023,Severe,Warning about kidney strain.,160,100
+Dec 2023,Severe,Maximized all meds.,165,102
+Jan 2024,Critical,Patient at stroke risk.,168,104
+Feb 2024,Critical,Considered hospitalization.,170,105
+Mar 2024,Critical,Consulted Rheum.,172,106
+Apr 2024,Critical,NSAID stopped by Rheum. Rapid fluid loss.,170,105
+May 2024,Mild,Stopped heavy diuretic.,145,90
+Jun 2024,,Stopped 3rd BP med.,135,85
+Jul 2024,,Reduced baseline meds.,128,82
+Aug 2024,,Back to original baseline.,124,80
+Sep 2024,,BP completely stable.,120,78
+Oct 2024,,Routine follow-up.,118,78
+Nov 2024,,Routine follow-up.,118,78
+Dec 2024,,Routine follow-up.,118,78
+Jan 2025,,BP excellent. Maintenance only.,118,78
+Feb 2025,,BP excellent. Maintenance only.,118,78
+Mar 2025,,BP excellent. Maintenance only.,118,78
+Apr 2025,,BP excellent. Maintenance only.,118,78
+May 2025,,BP excellent. Maintenance only.,118,78
+Jun 2025,,BP excellent. Maintenance only.,118,78

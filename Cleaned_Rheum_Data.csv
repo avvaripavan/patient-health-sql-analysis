@@ -1,0 +1,31 @@
+Month,Knee_Pain_Score,Avg_Daily_Steps,Doctors_Action
+Jan 2023,4,6500,Continue physical therapy.
+Feb 2023,4,6500,Continue physical therapy.
+Mar 2023,4,6500,Continue physical therapy.
+Apr 2023,4,6500,Continue physical therapy.
+May 2023,4,6500,Continue physical therapy.
+Jun 2023,4,6500,Continue physical therapy.
+Jul 2023,9,2000,Prescribed high-dose NSAID.
+Aug 2023,8,2200,Refilled NSAID.
+Sep 2023,7,2000,Refilled NSAID.
+Oct 2023,6,1800,Refilled NSAID.
+Nov 2023,5,1500,Patient complains of fatigue.
+Dec 2023,5,1400,Refilled NSAID.
+Jan 2024,6,1200,Added painkiller patch.
+Feb 2024,7,1100,Patient barely walking.
+Mar 2024,7,1000,Chart review: recognized medication cascade.
+Apr 2024,7,1000,STOPPED NSAID. Started joint injections.
+May 2024,3,2500,Injections effective. PT restarted.
+Jun 2024,2,4000,Mobility improving.
+Jul 2024,2,5000,Refilled injections.
+Aug 2024,2,5500,Great progress.
+Sep 2024,3,6000,Mobility fully restored.
+Oct 2024,2,6500,Routine checkup.
+Nov 2024,2,6800,Refilled injections.
+Dec 2024,2,7000,Routine checkup.
+Jan 2025,2,7000,Maintenance injections. Doing well.
+Feb 2025,2,7000,Maintenance injections. Doing well.
+Mar 2025,2,7000,Maintenance injections. Doing well.
+Apr 2025,2,7000,Maintenance injections. Doing well.
+May 2025,2,7000,Maintenance injections. Doing well.
+Jun 2025,2,7000,Maintenance injections. Doing well.

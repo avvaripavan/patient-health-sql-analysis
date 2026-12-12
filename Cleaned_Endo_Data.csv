@@ -1,0 +1,31 @@
+Month,Weight_lbs,HbA1c,Doctors_Action
+Jan 2023,190,7.1,Maintain Metformin
+Feb 2023,190,7.1,Maintain Metformin
+Mar 2023,190,7.1,Maintain Metformin
+Apr 2023,190,7.1,Maintain Metformin
+May 2023,190,7.1,Maintain Metformin
+Jun 2023,190,7.1,Maintain Metformin
+Jul 2023,192,7.2,Advised to monitor diet.
+Aug 2023,195,7.3,Added 2nd diabetes med.
+Sep 2023,198,7.5,Strongly advised lifestyle changes.
+Oct 2023,202,7.7,Warning about insulin.
+Nov 2023,206,7.9,Prescribed low-dose insulin.
+Dec 2023,210,8.2,Increased insulin dose.
+Jan 2024,214,8.5,Maximized insulin.
+Feb 2024,216,8.7,Patient highly fatigued.
+Mar 2024,218,8.8,Chart review requested.
+Apr 2024,218,8.8,Awaiting specialty consult.
+May 2024,212,8.3,Stopped insulin (weight dropping).
+Jun 2024,205,7.8,Reduced 2nd med.
+Jul 2024,198,7.4,Back to baseline Metformin.
+Aug 2024,194,7.1,Praising weight loss.
+Sep 2024,190,6.9,Maintain Metformin.
+Oct 2024,188,6.7,Maintain Metformin.
+Nov 2024,187,6.6,Maintain Metformin.
+Dec 2024,186,6.6,Great control.
+Jan 2025,185,6.5,Routine follow-up. Excellent control.
+Feb 2025,185,6.5,Routine follow-up. Excellent control.
+Mar 2025,185,6.5,Routine follow-up. Excellent control.
+Apr 2025,185,6.5,Routine follow-up. Excellent control.
+May 2025,185,6.5,Routine follow-up. Excellent control.
+Jun 2025,185,6.5,Routine follow-up. Excellent control.
